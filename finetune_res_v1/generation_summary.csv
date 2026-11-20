@@ -1,0 +1,10 @@
+author,language,total_generated,avg_tokens,min_tokens,max_tokens,avg_time_sec,total_time_min,temperature,top_p,max_new_tokens
+Hafez Ibrahim,arabic,20,400.0,400,400,63.393,21.13,0.7,0.92,400
+Nizar Qabbani,arabic,20,400.0,400,400,63.59,21.2,0.7,0.92,400
+Mahmoud Darwish,arabic,20,400.0,400,400,63.255,21.09,0.7,0.92,400
+Antonio Machado,spanish,20,400.0,400,400,63.286,21.1,0.7,0.92,400
+Federico García Lorca,spanish,20,400.0,400,400,63.426,21.14,0.7,0.92,400
+Pedro Salinas,spanish,20,400.0,400,400,62.939,20.98,0.7,0.92,400
+Boiardo,italian,20,392.2,244,400,61.746,20.58,0.7,0.92,400
+Ariosto,italian,20,400.0,400,400,62.693,20.9,0.7,0.92,400
+Dante,italian,20,400.0,400,400,62.468,20.82,0.7,0.92,400

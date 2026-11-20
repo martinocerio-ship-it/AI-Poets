@@ -1,0 +1,4 @@
+language,author,Real Test,Finetuned (Ours),Gemini,Llama 3.2 Base,Llama 3.1 Base,Random Baseline,gap_Finetuned (Ours),gap_Gemini,gap_Llama 3.2 Base,gap_Llama 3.1 Base,pass_Finetuned (Ours),pass_Gemini,pass_Llama 3.2 Base,pass_Llama 3.1 Base
+arabic,Hafez Ibrahim,0.7551,0.7591,0.542,0.1635,0.3426,0.4182,-0.004,0.2131,0.5916,0.4125,0.45,0.0,0.0,0.0
+arabic,Mahmoud Darwish,0.4186,0.5978,0.6097,0.196,0.3152,0.3499,-0.1792,-0.1911,0.2226,0.1034,0.8,1.0,0.0,0.125
+arabic,Nizar Qabbani,0.5832,0.5646,0.8418,0.4381,0.4326,0.4216,0.0186,-0.2586,0.1451,0.1506,0.2,1.0,0.125,0.0

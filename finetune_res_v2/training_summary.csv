@@ -1,0 +1,2 @@
+total_time_min,total_steps,peak_gpu_gb,trainable_params,total_params,trainable_pct,pct_truncated,train_samples,val_samples,final_train_loss,best_eval_loss,best_eval_step,use_unsloth,bf16,model_id,max_seq_length,lora_r,lora_alpha,gradient_checkpointing
+90.49,134,8.29,41943040,4582543360,0.92,9.64,1058,304,2.366774320602417,2.846808910369873,5,False,False,meta-llama/Llama-3.1-8B,512,8,32,True

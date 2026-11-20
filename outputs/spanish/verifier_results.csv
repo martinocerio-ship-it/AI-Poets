@@ -1,0 +1,4 @@
+language,author,Real Test,Finetuned (Ours),Gemini,Llama 3.2 Base,Llama 3.1 Base,Random Baseline,gap_Finetuned (Ours),gap_Gemini,gap_Llama 3.2 Base,gap_Llama 3.1 Base,pass_Finetuned (Ours),pass_Gemini,pass_Llama 3.2 Base,pass_Llama 3.1 Base
+spanish,Antonio Machado,0.675,0.3908,0.6374,0.2644,0.2039,0.2094,0.2842,0.0376,0.4106,0.4711,0.05,0.25,0.0,0.0
+spanish,Federico García Lorca,0.597,0.602,0.5702,0.4256,0.6081,0.3692,-0.005,0.0268,0.1714,-0.0111,0.45,0.125,0.125,0.25
+spanish,Pedro Salinas,0.7721,0.8273,0.7702,0.1822,0.3573,0.3215,-0.0552,0.0019,0.5899,0.4148,0.7,0.125,0.0,0.0

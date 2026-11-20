@@ -1,0 +1,974 @@
+author,language,sample_id,generated_text,tokens_generated,gen_time_sec
+Hafez Ibrahim,arabic,0,"يا نيلُ هل بعدَ التنائي مآبُ؟
+أمْ أنَّ في صمتِ الليالي عِتابُ؟
+
+مصرُ التي رُضِعَتْ كرامةَ دهرِها
+أضحتْ، وفي عيْنِ البرايا شُحوبُ
+
+قومٌ أضاعوا المجدَ وهو مُنارُهُم
+وغدوا، وفي أيديهِمُ الأسبابُ
+
+أينَ الحكيمُ يداوي جرحَ أُمَّتِنا
+والنارُ في جوفِ القلوبِ لَهيبُ؟
+
+لا تَرْكُنوا للدَّهرِ إِنَّ خُطوبَهُ
+داءٌ، وعِلاجُ الرُّؤوسِ صَوابُ
+
+كونوا كصَخرِ النيلِ في بأسائِهِ
+إنَّ التَّعاونَ في الحِمى إيجابُ",60,0.0
+Hafez Ibrahim,arabic,1,"يَا نِيلُ، هَلْ بَعْدَ طُولِ الصَّمْتِ مِنْ خَبَرِ؟
+أَمْ مَاتَ فِيكَ صَدَى الآبَاءِ فِي السِّيَرِ؟
+تَجْرِي وَفِي مَوْجِكَ الأَسْرَارُ حَائِرَةٌ
+تَحْكِي عَنِ المَاضِيَ المُنْهَارِ فِي الحُفَرِ!
+رَأَيْتُ فِيكَ ذَوِي البُؤْسَى، قَدِ انْحَنَوْا
+يَسْتَرْحِمُونَ خُيُوطَ الفَجْرِ فِي السَّحَرِ
+أَيْنَ الكَرَامَةُ وَالأَيَّامُ تَسْحَقُنَا؟
+وَأَيْنَ حَقٌّ بَدَا كَالنَّجْمِ فِي القَمَرِ؟
+يَا أُمَّةً لُغَةُ الأَضْدَادِ تَحْفَظُهَا
+فَهَلْ نُضَيِّعُ عَهْدَ العِلْمِ وَالظَّفَرِ؟
+لَا يَعْرِفُ المَجْدَ مَنْ يَبْكِي بِمَنْزِلِهِ
+بَلْ يَعْرِفُ المَجْدَ مَنْ يُبْنَى عَلَى الخَطَرِ
+إِنِّي سَأَشْدُو، وَلَوْ سَدَّ الرَّدَى أُذُنًا
+شِعْرًا يَسِيلُ بِهِ بَعْضِي مِنَ الدُّرَرِ
+فَمَا حَيَاةُ الفَتَى إِلَّا بِمَوْقِفِهِ
+يَوْمَ النِّزَالِ، بِقَلْبٍ صَادِقِ النَّظَرِ
+يَا مِصْرُ قُومِي، فَإِنَّ الدَّهْرَ يَرْقُبُنَا
+وَمَا لَنَا غَيْرَ عَزْمِ الحُرِّ فِي الصِّيَرِ",105,0.0
+Hafez Ibrahim,arabic,2,"إليك هذه الأبيات التي تحاكي أسلوب حافظ في قضايا الأمة والفقر واللغة:
+
+يا ابْنَ الكِنانَةِ، كَيْفَ نَمْضِي في الثَّرَى؟ ... والنَّيْلُ يَبْكِي، هَلْ دِمَاؤُكَ قَدْ جَرَى؟
+
+رَأَيْتُ اليَتِيمَ بِلا مَعِينٍ حَائِرًا ... يَشْكُو لِلَيْلِ بَؤْسَهُ، مَا أَقْسَرَا!
+
+أَيْنَ المُرُوءَةُ في بِلادٍ أُغْلِقَتْ ... أَبْوَابُهَا دُونَ الضَّعِيفِ، وَأَجْهَرَا؟
+
+لا تَعْجَبُوا لِفَاقَةٍ قَدْ أَوْدَعَتْ ... في القَلْبِ جُرْحًا، لا يَزَالُ مُسَعَّرَا
+
+يا أُمَّةً لُغَةُ الضَّادِ حِصْنُهَا ... هَلْ نَسْتَفِيقُ لِنَسْتَعِيدَ المَفْخَرَا؟
+
+عِلمٌ وَأَخْلَاقٌ، فَمَا مِنْ حِيلَةٍ ... لِلْمَجْدِ غَيْرُهُمَا، فَعِشْ مُتَحَرِّرَا",79,0.0
+Hafez Ibrahim,arabic,3,"يا مِصْرُ قُومي فالمَعالي تُنادي
+واستنهضي هِمَمَ الرِّجالِ بِنادي
+
+أنا ابنُ نيلكِ، والهمومُ بَواسطي
+تَغتالُ حُلْمي في مَدَى الآبادِ
+
+أَرنو لِكُوخٍ في الضَّواحي صامِتٍ
+يَشكو الجَوى ويَئِنُّ تحتَ غِوادي
+
+هل يُنصِفُ المَظلومَ عَدْلٌ غائِبٌ؟
+أم أنَّ قيدَ الفقرِ سِرُّ عِنادي؟
+
+لا يَنثني عَزْمُ الكريمِ بِفَاقَةٍ
+إنَّ الكرامةَ مَنْبَتُ الأَمجادِ
+
+يا نيلُ حدِّثْ عن شُعوبٍ صَبَرَتْ
+تَبني الحياةَ بِأَنْفُسٍ وجِهادِ
+
+فالغَدُ آتٍ بالضياءِ مُبَشِّراً
+رغمَ السَّوادِ ومُحكَمِ الأصفادِ",67,0.0
+Hafez Ibrahim,arabic,4,"يا نيلُ، هل بَعدَ المَغيبِ طُلوعُ؟
+أمْ أنَّ دَهرَكَ بالأسى مَطبوعُ؟
+
+قِفْ في رِحابِ ""القاهرةِ"" نَاظِراً
+تَلْقَ الدَّراري.. والفقيرُ يَجوعُ
+
+نَشكو المَذلَّةَ والأيادي قَصيرةٌ
+والعِلمُ غارَ، والنفوسُ صَريعُ
+
+أينَ ""الرِّجالُ"" لِيَرفَعوا عَزمَ العُلا؟
+إنَّ الحَياةَ لِصاحبٍ لا يَهجَعُ
+
+قَد خُضتُ غَمْرَ الحَادثاتِ مُنافِحاً
+عَنْ أُمَّةٍ، نَيرانُها لا تُقلِعُ
+
+لا تَحسَبَنَّ المَجدَ يُدرَكُ بالرُّؤى
+المَجدُ سَيفٌ.. والقَناةُ دُروعُ
+
+يا أُمَّةً بَنتِ القُصورَ قَديمةً
+اليومَ مَجدُكِ في العُيونِ دُموعُ!
+
+فَاشحَذْ هِمامَتَكَ، فالزَّمانُ مُصارِعٌ
+لا يَعرفُ الضعفاءَ، ولا يَخضعُ",76,0.0
+Hafez Ibrahim,arabic,5,"مصرُ والنهضةُ المرجوَّة
+
+يَا مِصْرُ قُومِي فَقَدْ طَالَ السُّهَادُ بِنَا ... وَالفَقْرُ يَنْهَشُ فِي الأَحْشَاءِ وَالدِّينِ
+كَمْ ذَا يُرَاقُ دَمٌ وَالجَهْلُ يَقْتُلُنَا ... وَنَحْنُ نَرْقُبُ أَنْوَارَ المَيَادِينِ
+يَا أُمَّةً لَمْ يَزَلْ فِي مَهْدِهَا أَمَلٌ ... يَمُدُّ كَفَّ الرَّجَا لِلْعِزِّ وَاللِّينِ
+إِنِّي أَرَى النِّيلَ يَبْكِي حَالَ أَبْنَائِهِ ... وَيَسْأَلُ الصَّبْرَ بَيْنَ الحِينِ وَالحِينِ
+فَإِنْ أَرَدْتُمْ حَيَاةَ العِزِّ فِي زَمَنٍ ... يَمُوجُ بِالذُّلِّ، فَالْعِلْمُ بَرَاهِينِي
+لا يَسْتَقِيمُ بِنَاءٌ دُونَ مِئْذَنَةٍ ... وَلا تَعِيشُ بِلادٌ دُونَ تَمْكِينِ
+فَاقْرَؤُوا يَا شَبَابَ النِّيلِ إِنَّ لَكُمْ ... فِي مَجْدِ أَجْدَادِكُمُ كُلَّ المَوَازِينِ
+فَإِنَّمَا المَرْءُ بِالأَخْلاقِ يَرْفَعُهُ ... عِلْمٌ يُنِيرُ دُرُوبَ العَازِمِينَ",95,0.0
+Hafez Ibrahim,arabic,6,"يا نِيلُ، هَل بَعدَ الشَّتاتِ مَآبُ؟
+أَم أَنَّ حَظَّكَ في الدُّنى أَتعابُ؟
+
+نَظَرتُ في وَجهِ البِلادِ، فَلَم أَجِد
+إِلَّا صُدوراً ضاقَ فيها العِتابُ
+
+يا قَومِ، إِنَّ الجُوعَ سَيفٌ قاطِعٌ
+يُدمي القُلوبَ، وَلا يُرى لِجِراحِهِ طِبُّ
+
+ما بالُ أَرضي وهي مَهدُ حَضارَةٍ
+تَشكو الهَوانَ، وَفي حِماها النَّهبُ؟
+
+كُنتُم لُيوثاً في الحُروبِ، فَما لَكُم
+خَنَعَت لِغَيرِ اللهِ فيكُمُ الرُّكَبُ؟
+
+إِنَّ الإِباءَ هُوَ الحَياةُ، فَموتوا
+شُمّاً، فَمَوتُ الحُرِّ فيهِ مَآرِبُ
+
+فَاحيَوا لِتَبنوا مَجدَكُم بِسَواعِدٍ
+لا تَستَكينُ، فَذاكَ هُوَ المَطلَبُ
+
+يا مِصرُ، إِنِّي وَالقَصيدُ كِلاهُما
+جُندٌ لِأجلِكِ، وَالحَديثُ عُجابُ",85,0.0
+Hafez Ibrahim,arabic,7,"صوتٌ مِن ضِفافِ النيل
+
+سَلِ النيلَ عَن مَجدي وَعَن قِصَصِ الدَّهرِ ... فَكَم شَهِدَت أَمواجهُ بَطشَةَ الفَخرِ
+أَنا ابنُ وادٍ تَرَبّى في مَعارِجِهِ ... صِدقُ الحَديثِ وَحُبُّ العِزِّ في الصَّدرِ
+وَيا أَيُّها القَومُ، لا تَنسوا مَواجِعَنا ... بَينَ اليَتامى وَأَربابٍ مِنَ الفَقرِ
+فَما العَدلُ إِلا صَرخَةٌ في حَناجِرٍ ... تُنادي بِحَقٍّ ضاعَ في عَتَمَةِ العُمرِ
+أَلا إِنَّما الأَوطانُ تُبنى بِساعِدٍ ... يَذودُ عَنِ الأَحرارِ في طِيَّةِ السِّرِّ
+فَيا مِصرُ صَبراً، إِنَّ لِلعِزِّ غايَةً ... تُطاوِلُ هامَ النَّجمِ في لُجَّةِ البَحرِ
+سَأَمضي وَخَطوي لا يَلينُ لِنائِبٍ ... وَأَنثُرُ شِعري حُجَّةً في فَمِ الدَّهرِ",92,0.0
+Nizar Qabbani,arabic,0,"يا امرأةً، تختصرُ في عينيها جغرافيا التعبْ
+أكتبُ لكِ، لا لأنني أحترفُ الكتابةَ
+بل لأنني أحترفُ الاحتراقَ في حضرةِ ضوئكِ.
+المدينةُ في الخارجِ تثرثرُ عن الممنوعِ،
+وعن تقاليدِ القبيلةِ التي لا تفقهُ لغةَ المطر..
+دعينا، يا صغيرتي، نكونُ الكفرَ الوحيدَ في هذا الزمنِ المكتظِّ بالخوف.
+أنا لا أريدُ منكِ قصيدةً، ولا طقوساً،
+أريدُ فقط أن تكوني الشارعَ الذي أضيعُ فيهِ،
+والمقهى الذي يشربُ قهوتَهُ على مهلٍ،
+والوطنَ الذي لا يطردني حينَ أعلنُ عصياني.
+تأملي أصابعي.. إنها لا تزالُ ترتجفُ كلما مرَّ عطركِ من جوارِ حكايتي.
+أحبكِ..
+بفوضويةِ نبيٍّ فقدَ كتابَهُ في الزحام..
+وببساطةِ طفلٍ،
+لم يجدْ في هذا العالمِ الواسعِ
+سوايَ.. ليعطيهِ قلبَهُ.",103,0.0
+Nizar Qabbani,arabic,1,"يا سيدةَ الضوءِ، وآخرَ ما تبقّى لي من طقوسِ الكتابة..
+كيفَ أكتبُ عنكِ، والمدادُ في يدي يغارُ من تفاصيلِ يديكِ؟
+أنتِ لستِ امرأةً عابرةً في ذاكرةِ الوقتِ،
+أنتِ الفوضى الجميلةُ التي رتّبتْ فوضى حياتي،
+أنتِ المطرُ الذي يغسلُ دمشقَ من غبارِ الحزن،
+والقصيدةُ التي ترفضُ أن تنتهي..
+
+كلما حاولتُ أن ألملمَ شتاتي،
+أغرقُ في عطركِ البرّيِّ، وأكتشفُ أنَّ اللغةَ ضيقةٌ جداً على اتساعِ أنوثتكِ.
+يا صديقةَ كلِّ فصولي..
+أحبُّكِ بجنونِ شاعرٍ لا يملكُ من الثروةِ إلا دفترَ يومياته،
+وبراءةِ طفلٍ يخبئُ حبَّهُ في علبةِ كبريت..
+أنتِ الوحيدةُ التي تليقُ بها دماءُ قلبي،
+والوحيدةُ التي تُعلّمني كيف أكونُ حراً،
+حينَ تضعينَ رأسَكِ على كتفي،
+فأنسى العالمَ.. وأنسى أني كبرتُ.",108,0.0
+Nizar Qabbani,arabic,2,"يا سيدتي..
+يا قمحَ بلادي، ويا مطرَ دمشقَ في تموز..
+كيف أكتبُ عنكِ، وكلُّ أقلامي حبرُها من طينِ الحزن؟
+أنتِ لستِ امرأةً عادية..
+أنتِ ثورةٌ مغلفةٌ بالياسمين..
+وحروبٌ صغيرةٌ تنشبُ في عينيّ كلما اقتربتِ.
+
+يقولون إنَّ الحبَّ ضعفٌ، وأنا أقولُ إنَّ الحبَّ هو التمردُ الوحيدُ الذي لا ندمَ عليه..
+كوني كما تشائين..
+موجةً تكسرُ قوانينَ الشاطئ،
+أو قصيدةً ترفضُ الانصياعَ لوزنِ الخليل..
+
+ففي حضرةِ عينيكِ..
+تصبحُ اللغةُ خجولةً، والقوافي عاريةً،
+وأصبحُ أنا..
+أولَ رجلٍ في التاريخ، يغرقُ في قطرةِ ماء..
+ويكتبُ على جدرانِ السماء:
+""أحبُّكِ.. فلتسقط كلُّ قواميسِ العالم"".",89,0.0
+Nizar Qabbani,arabic,3,"سيدتي..
+يا وردةً دمشقيةً تغفو على وسادةِ قصائدي،
+تعبتُ من البحثِ عن ""نهدٍ"" للكلماتِ في قواميسِ اللغة،
+كلما حاولتُ أن أكتبَ عنكِ،
+تتمردُ الحروفُ على أسطري،
+وتغرقُ أقلامي في حبرِ عينيكِ العسليتين.
+
+أحبكِ..
+ببساطةِ رغيفِ خبزٍ في صباحٍ شاميّ،
+وبعنفِ عاصفةٍ تحطمُ نوافذَ العزلةِ في قلبي.
+لا تسأليني عن اسمي،
+فأنا في حضرةِ جمالكِ أنسى حتى هويتي،
+أنسى أنني شاعرٌ،
+وأكتفي بأن أكونَ طفلاً يختبئُ في ثنايا ثوبكِ الحريري.
+
+يا امرأةً تُعيدُ ترتيبَ العالمِ بلمسةٍ من أصابعها..
+كوني قدري،
+فلا أريدُ نجاةً من هذا الغرقِ الجميل.
+فالحبُّ معكِ ليس مجردَ نزهةٍ في كتاب،
+بل هو الثورةُ الوحيدةُ التي لا أريدُ لها نهايةً،
+حتى لو كلفني الأمرُ.. كلَّ قصائدي.",108,0.0
+Nizar Qabbani,arabic,4,"يا سيدةَ الياسمين،
+لا تسألي كيف صارت قصائدي شواطئ،
+وكيف صارَ نهداكِ بوصلةً للمسافرين في بحرِ جسدكِ المتمرد.
+أنا لا أكتبُ شعراً، أنا أُهَرِّبُ الحريةَ في حقيبةِ كلماتٍ لا تعرفُ الصمت.
+دعي التقاليدَ القديمةَ في خزانةِ النسيان، فالحبُّ في دمشقَ ثورة، والقبلةُ -يا حلوتي- قانونٌ لا يعترفُ بالدساتير.
+
+اشربي قهوتكِ بهدوء،
+فالعصافيرُ تنتظرُ أن تبتسمي لتغني،
+وأنا أنتظرُ أن تفتحي عينيكِ لأعرفَ ملامحَ الربيع.
+يا امرأةً اختصرت كلَّ النساء في خصلةِ شعر،
+أنا لا أحبكِ فحسب،
+أنا أعبدُ فيكِ رقةَ الضوء، وعنفوانَ المطر.
+لا تخافي من حروفي، فهي خيولٌ جامحة،
+لكنها أمامَ عينيكِ،
+تصيرُ حماماً وديعاً.. يطلبُ السلام.",98,0.0
+Nizar Qabbani,arabic,5,"«كيفَ أكتبُ عنكِ، والمدنُ في عينيكِ تبدأُ وتنتهي؟
+أنتِ لستِ مجردَ امرأةٍ تمشي على أرضي..
+أنتِ خارطةٌ من الياسمينِ، وعقدٌ من قصائدِ الحزنِ والجنون. 
+
+أريدُ أن أشتريَ لكِ عصراً كاملاً من المطر،
+أضعُهُ في حقيبتِكِ الصغيرة، كي لا تظمأَ ذكرياتُنا في شوارعِ دمشق. 
+أنا لا أحبُّكِ كبقيةِ الرجال،
+أنا أحبُّكِ كقصيدةٍ تُكتبُ على جدرانِ المنفى،
+كثورةٍ تَلدُها العصافيرُ فوقَ شرفاتِ الغرباء.
+
+اخلعي عنكِ رداءَ الصمتِ والتقليد، 
+كوني أنتِ.. 
+فالحبُّ في قاموسي، ليسَ صلاةً تُؤدّى في الخفاء، 
+بل هو أن أعلنَ للعالمِ أنَّ الشمسَ لا تشرقُ إلا من نوافذِك، وأنَّ التاريخَ يبدأُ من اللحظةِ التي قررتِ فيها أن تعشقي.. وتتمرّدي.»",99,0.0
+Nizar Qabbani,arabic,6,"يا سيدتي..
+
+يا امرأةً تعبثُ بكلِّ تضاريسِ قصيدتي،
+هل أقولُ: أحبكِ؟
+وهل تُقالُ الشمسُ لشروقها؟
+أنتِ التي تجعلينَ من حبري ضوءاً، ومن أوراقي حديقةً لا تنام.
+
+كلما اقتربتِ،
+تتغيرُ خرائطُ العالمِ في عينيّ..
+تصيرُ المدنُ قناديلَ،
+ويصيرُ الوجعُ أغنيةً من ياسمين.
+
+لا تسألي عن حزني،
+فأنتِ حزني الجميل..
+وأنتِ دمشقي التي خبأتها تحت جلدي،
+خوفاً من أن يسرقها الغياب.
+
+يا امرأةً ليست كالنساء،
+يا نبيذي الصافي،
+يا فوضاي المرتّبة..
+أحبكِ،
+حتى تضيعَ اللغةُ في حضرةِ عينيكِ،
+ويكتفي العالمُ بهمسِ أصابعكِ على ورقِ قلبي،
+فلا يبقى من الوجودِ شيءٌ..
+إلا نحن،
+والحب.",91,0.0
+Nizar Qabbani,arabic,7,"سيدتي.. 
+يا امرأةً تلبسُ دمشقَ في معصمِها، وتغسلُ وجهَ الياسمينِ بدموعِ الحبرِ. 
+لا تسأليني كيفَ يكتبُ الرجلُ قصيدتَهُ حينَ تكونينَ أنتِ الأبجديةَ، والمنفى، والمبتدأ. 
+
+أنا لا أكتبُ لأجلِ التاريخ.. 
+أنا أكتبُ لأجلِ خصلةِ شعرٍ تشتعلُ على وسادتي، ولأجلِ ""نهدٍ"" يغفو كحمامٍ شاميٍّ خائفٍ بينَ أوراقي. 
+حبُّكِ ليسَ قصيدةً أقرؤها في مقهىً مهجور، بل هو ثورةٌ تقتلعُ جذورَ العزلةِ من حنجرتي. 
+
+أنتِ الشارعُ الذي يرفضُ أن ينام، والنافذةُ التي تسرقُ الضوءَ من الشمسِ لتمنحَهُ لقصائدي. 
+يا امرأةً اختصرتْ كلَّ نساءِ الأرضِ في بسمةٍ، وكلَّ عطشِ العصورِ في شفة.. 
+دعينا ننسى أبجدياتِ النحوِ والقواعد، فالحبُّ في حضرةِ عينيكِ.. هو اللغةُ الوحيدةُ التي لا تعترفُ بالنقطة، ولا تقبلُ بالاستراحة، ولا تجيدُ فنَّ الوداع.",110,0.0
+Mahmoud Darwish,arabic,0,"يقولُ الغريبُ للريحِ: خُذي ذكرياتي إلى الحقلِ، علَّ القمحَ ينمو أكثرَ حزناً. 
+أنا لستُ من هنا، ولستُ من هناك. أنا فكرةٌ عالقةٌ في حَلْقِ الزمانِ، بينَ حنيني لبيتي الذي هدمتْهُ القصيدةُ، وشوقي لغدٍ لا يأتي. يا أيها المارّونَ فوقَ أرصفةِ الحلمِ، لا توقظوا ظلي، فإني مشغولٌ بترميمِ سقفٍ سقطَ من سماءِ الذاكرة. 
+
+أحبُّكِ كما يحبُّ الشجرُ المطرَ في أرضٍ بلا جذور. هل تذكرينَ حينَ كُنا نتبادلُ الأسماءَ تحتَ شجرةِ الزيتونِ؟ كُنا نظنُّ أنَّ الوقتَ مُلكُنا، وأنَّ الموتَ مجردُ زائرٍ يطرقُ البابَ ثم يرحلُ قبلَ أن نشربَ القهوة. 
+
+الآن، أقفُ على حافةِ الأفقِ، أرتّبُ حكاياتي كمن يرتّبُ حقائبَ السفرِ لبلادٍ لا توجدُ إلا في كُتبِ التاريخِ الممزقة. أنا الغريبُ، وأنا القريبُ، وأنا الغيابُ الذي يملأُ المدى.. ولا أحدَ يقرأُ اسمي على الحجرِ، فالطريقُ هي القصيدةُ، والوطنُ هو الموعدُ الذي تأخّرَ كثيراً.",130,0.0
+Mahmoud Darwish,arabic,1,"أنا لا أحنُّ إلى شيء، غير رائحةِ الخبزِ تحت شمسِ الظهيرة.
+هنا، في مطارِ الغيابِ، أضعُ حقائبي كأنني أضعُ جثةً لتاريخٍ لا ينام.
+الزيتونةُ التي تركتُها خلفي ما زالت تُحصي أصابعي التي غادرت،
+وما زالت تسائلُ الريحَ: مَن يُصلحُ كسرَ الضوءِ في بيتنا القديم؟
+أشربُ قهوتي في مقهىً غريب، 
+أشربُها مُرّةً، كأنني أشربُ ما تبقى من بلادي في فنجانٍ من صمت.
+لا وطنَ لي إلا المسافة،
+ولا لغةَ لي إلا هذا الانتظارُ الذي ينمو على جدرانِ الذاكرة.
+أيها العابرُ في دمي، هل ستعود؟
+أم أن العودةَ مجردُ خطأٍ ارتكبَهُ الخيالُ في غفلةٍ من الواقع؟
+أنا القادمُ من حلمٍ بعيد،
+أنا الذي يكتبُ اسمَهُ على جدارِ الغيمِ، 
+كي لا يضيعَ الطريقُ
+إلى بيتٍ صارَ مجردَ فكرةٍ في رأسِ الله.",118,0.0
+Mahmoud Darwish,arabic,2,"أُعلّقُ خُطايَ على حافةِ الغياب،
+فلا الريحُ تحفظُ عنواني،
+ولا السنونو يذكرُ أين خبأتُ مفاتيحَ داري القديمة.
+أنا الذي شربتُ قهوةَ الصباحِ في حلمٍ،
+ورأيتُ ظِلّي يركضُ خلفَ سحابةٍ عابرةٍ فوقَ سياجٍ من حديد.
+يقولون لي: ""لا وطنَ لكَ في المدى"".
+فأقولُ: ""الوطنُ شجرةُ زيتونٍ تنمو في مسامِ جلدي،
+وقصيدةٌ لم تكتملْ فصولُها بعدُ"".
+
+ما الفرقُ بيني وبينَ الغيمِ؟
+كِلانا يغادرُ دونَ وداعٍ،
+كِلانا يكتبُ بياضاً على ورقِ الرملِ.
+يا لهذهِ البلادِ التي تنبتُ في الحناجرِ كجُرحٍ لا يلتئمُ،
+وكأنّها الأملُ الوحيدُ لنهايةِ هذا السفرِ الطويل.
+سأنتظرُ..
+فالانتظارُ هو المهارةُ الوحيدةُ لمن لا يملكونَ سوى الذكرى،
+ولأنّني، بكلِّ بساطةٍ،
+ما زلتُ أتنفسُ لأكتبَ اسمي،
+على جدارِ هذا الكونِ..
+حراً.",109,0.0
+Mahmoud Darwish,arabic,3,"سأكتبُ اسمي على جدارِ الهواءِ، لأنّ الجدارَ الذي لمستهُ يدي صارَ غريباً، وصارتْ يدي شجرةً من ندمٍ. أيّها الغريبُ الذي يقتسمُ معي رغيفَ النفي، هل نتذكّرُ كيفَ كانَ البحرُ يغسلُ أقدامَنا؟ وكيفَ كانتْ أعمارُنا تُقاسُ بأغصانِ الزيتونِ لا بالتقاويمِ؟
+
+نحنُ لا نرحلُ، نحنُ ننتظرُ أنْ نصلَ إلى المكانِ الذي بدأنا فيهِ، إلى حجرٍ يعرفُ ملمسَ أصابعِنا. الوطنُ ليسَ حقيبةً من الذكرياتِ، ولا زجاجةً من رملٍ ملوّن، بل هوَ نبرةُ الخوفِ التي تسبقُ الفجرَ، وهوَ قدرتنا على الابتسامِ رغمَ الندوبِ.
+
+لا تسألْني مَن أنا، فأنا ابنُ اللحظةِ التي انكسرَ فيها الوقتُ، أنا قصيدةٌ تحاولُ أنْ تعودَ إلى شفتي، فلا تجدُ سوى الريحِ. سنعودُ، ليسَ لأننا نؤمنُ بالوعودِ، بل لأنّ الأرضَ لا تزالُ تحفظُ بصماتِ أقدامِنا، ولأننا، حتى في غيابنا، نحرسُ ظلالَنا من الزوال.",122,0.0
+Mahmoud Darwish,arabic,4,"يقولُ الغريبُ الذي لم يجدْ في الحقائبِ غيرَ مراياكَ: 
+لا تفتحِ البابَ للريحِ، فالبيتُ نامَ على كتفِ الذكرياتِ.
+أنا لستُ مني، أنا لستُ منكَ، أنا من فضاءِ القصيدةِ، 
+أرسمُ في حجرِ الوقتِ ظلاً لزيتونةٍ لم تعدْ في بلادي، 
+تغني للريحِ عني، وعنكَ، وعن وطنٍ كانَ يسكُنُ في غيمةٍ. 
+لماذا نعيشُ لنحملَ أسماءَنا كالجنائزِ؟ 
+ولماذا نحبُّ البلادَ التي لا تحبُّ انتظارَنا عندَ عتبةِ الفجرِ؟ 
+أنا كاتبُ الغيبِ في لحظةِ السهوِ، 
+أنبشُ في قاعِ ذاكرتي عن رصيفٍ يضمُّ خطايَ، 
+فلا أجدُ غيرَ سماءٍ بلا غيمةٍ، 
+وغيرَ طريقٍ يطولُ.. يطولُ، 
+كأنَّ المدى ضيقٌ يتنفسُ من رئةِ الشوقِ. 
+لا شيءَ في اليدِ.. إلا بقايا الحنينِ، 
+ولا شيءَ في القلبِ.. إلا صدى البندقيةِ، أو رغبةِ العشبِ في أن ينامَ على قبرِ فارسٍ مجهولٍ، نسيَ في الجيبِ مفتاحَ الدارِ، ومضى إلى الأبدِ.",126,0.0
+Mahmoud Darwish,arabic,5,"أقفُ على عتبةِ الذاكرة، حيثُ يمتزجُ الملحُ بالندى. لم يكنِ الوطنُ بقعةً مُسيّجةً على الخريطة، بل كان ذاك الضوءَ المتسللَ من شقوقِ البيتِ القديم، ينمو فينا كشجرةِ زيتونٍ لا تَعرفُ الخريف. 
+
+أكتبُ اسمي على جناحِ غيمةٍ عابرة، وأنتظرُ عودةَ الغريبِ إلى غريبٍ يسكنُ ملامحه. يا أيها الوقتُ، أأنتَ سجنٌ أم ممرٌّ إلى غدٍ لا يجيء؟ نحنُ المسافرونَ بغيرِ حقائبَ، إلا من بقايا عطرٍ، ورسالةٍ لم تُفتح بعد. هل تذكرُ كيف كانتِ الأشجارُ تُحاورُ أرواحنا في عزلةِ الظهيرة؟ كيف صارَ القمحُ صلاةً في حقولِ الفقد؟ 
+
+أنا الغريبُ الذي يرقصُ فوقَ حبلِ الحنين، والشمسُ تغربُ ببطءٍ في دمي، فأبحثُ عن وطنٍ في قصيدةٍ.. تأبى أن تكتمل، كأنَّ تمامها يعني الغياب. 
+
+هنا، في غرفةِ المنفى، أزرعُ الظلَّ، وأنتظرُ أن يزهرَ وطناً.",118,0.0
+Mahmoud Darwish,arabic,6,"«أكتبُ اسماً على جدارِ الغيم، لعلَّ الريحَ تقرؤُه حين تعودُ من منفايَ.. 
+أيها المكانُ الذي لا يشبهُني، لماذا تتركُ ظلَّكَ عالقاً في معطفي؟
+الذاكرةُ ليستْ حقيبةً للسفر، الذاكرةُ حقلُ قمحٍ محروقٍ نبتت فيهِ فجأةً، زهرةٌ من دمي. نحنُ الغرباءُ الذين يحملونَ بلادهم في ""نوتةٍ"" موسيقية، أو في رغيفِ خبزٍ يابسٍ لا يأكلُه الجوع. 
+
+سأنتظرُكَ على حافةِ الضوء، حيثُ تصيرُ الحربُ مجردَ حكايةٍ لجدَّةٍ عمياء، وحيثُ تصيرُ الأرضُ، أخيراً، أوسعَ من كفِّ اليد، وأدفأَ من فكرةِ العودة. هل نكفي لنكونَ وطنَ أنفسِنا؟ لا أدري. لكنَّ البحرَ سيمحو أثري، وسيكتبُ في الرملِ اسمكَ.. يا وطني الذي لا يقرؤُني، ولا يعرفُ أنَّني ما زلتُ، هنا، أعدُّ الخطى لأرى إن كان الطريقُ لا يزالُ حياً، أم أنَّ المسافةَ أكلتْ ملامحَنا، وتركتنا معلقينَ على خيطٍ رفيعٍ من الأملِ والعدم.»",124,0.0
+Mahmoud Darwish,arabic,7,"«سأرسمُ وطناً على جدارِ الغياب. 
+
+أنتِ الآن بعيدة، كأنكِ شرفةُ حلمٍ لم يكتمل، وأنا أقيسُ المسافةَ بيني وبين قلبي بخطواتِ العائدِ من حصار. يا لهذه البلاد التي تنمو في دمي كشجرةِ زيتونٍ منسيةٍ في باحةِ الذاكرة. 
+
+أشربُ قهوتي، والريحُ تمرُّ عبرَ نافذتي مثل غريبٍ يعرفُ عنواني لكنه لا يطرقُ الباب. هل الموتُ هو أن نكونَ مجهولين في أوطاننا؟ لا. الموتُ هو أن نعرفَ الطريقَ جيداً، ولا نجدَ البيت.
+
+أيتها القصيدة، كوني لي جسداً، فقد أتعبني هذا الخيالُ المشتتُ بين نهدِ الأفقِ وذاكرةِ الرصاص. أنتِ، يا ابنةَ الماءِ والريح، هل سأراكِ غداً؟ غداً ليس يوماً، غداً هو فكرةُ العودةِ التي نؤجلها لكي نبقى على قيدِ الحب. 
+
+أنا ابنُ الانتظارِ، وأنتِ الغيمةُ التي لن تُمطر. ومع ذلك، أكتبُ لكِ: ""سلاماً على جسدٍ صارَ خريطةً، وسلاماً على وطنٍ صارَ قصيدة"".»",127,0.0
+Federico García Lorca,spanish,0,"La luna se ha colgado de un clavo de olvido.
+El río, serpiente de plata y de sombra,
+baja arrastrando el sueño de los caballos cansados.
+¡Ay, la noche que se abre como una herida!
+
+Un puñal de fresno busca la cintura del aire,
+mientras las guitarras, con dedos de espectro,
+rompen el silencio de los caminos blancos.
+No hay más que el grito de un grillo de hielo
+y el olor de la sangre que sube por la cal.
+
+La muerte se sienta en el borde del pozo,
+con sus manos de mimbre y su sed de jazmín.
+Todo es un verde que se torna ceniza,
+todo es un eco que se pierde en el monte,
+donde el viento, jinete de vidrio,
+se clava en el pecho de la tarde
+que muere, entre dos olivos,
+bajo el peso ciego de las estrellas.",143,0.0
+Federico García Lorca,spanish,1,"La luna de metal**
+
+La luna, herida de plata, baja por la vereda de los olivos mudos. Trae en sus dedos de hielo un presagio de azahar y de ceniza. ¿Quién galopa en la noche, jinete sin nombre, con el pecho abierto como una granada?
+
+El caballo de sombra relincha hacia el río, donde las aguas espejan un duelo antiguo de metales y sangre. Ay, la aceituna negra, colgada del cielo como un ojo que no parpadea. El viento, gitano de voz rota, silba entre los juncos y las guitarras quebradas de la madrugada.
+
+No hay refugio para quien busca la sombra del amor prohibido. Solo el filo del puñal, que aguarda, paciente, bajo la seda fría de la noche, mientras el campo, en un suspiro de jazmines, se desangra lentamente hacia el olvido.",134,0.0
+Federico García Lorca,spanish,2,"La luna se clava en el lomo de los olivares, una luna de metal que corta el aliento del viento. El caballo negro, de crines de sombra y sueño, galopa hacia el filo donde el agua se vuelve sangre. 
+
+¡Ay, los puñales de plata bajo la falda de la noche! La aceituna espera el mordisco del escarchado, y el río, ciego y sordo, arrastra su luto de sed.
+
+No mires, gitano, la herida que florece en la piedra, pues el aire tiene el peso de un ataúd de azahar. La muerte se sienta a la mesa con sus dedos largos de humo y azufre, y el olivar suspira un eco de cante jondo mientras la luna, impasible, escribe en el polvo el nombre de quien ya no respira.
+
+Se ha detenido el tiempo en el filo del cuchillo. El silencio es un pozo de cal viva.",146,0.0
+Federico García Lorca,spanish,3,"La luna se viste de plata fría sobre el olivar muerto. 
+Un caballo de sombra galopa en el vientre de la noche, 
+llevando un jinete de viento y azufre. 
+¿Adónde vas, jinete de metal? 
+
+La sangre gotea en los surcos de la tierra, 
+y el cuchillo de la albahaca busca una garganta. 
+Todo es verde. 
+Verde de sábanas frías, 
+verde de sueño de ahogado bajo el río que no vuelve. 
+El cielo es un pañuelo negro que se deshilacha entre las ramas de los pinos. 
+Y en el horizonte, una guitarra rota llora por los niños que no nacieron. 
+
+No preguntes por el nombre de la estrella, 
+que la muerte está sentada en el quicio de la puerta, 
+afilando su navaja de luz y sal. 
+Duerme, niño, que el caballo se ha quedado quieto, 
+atrapado en el relámpago eterno de la herida.",142,0.0
+Federico García Lorca,spanish,4,"La luna es una moneda de plata que se le cae a la noche en el pozo del olvido. Sobre el lomo del olivar, el viento peina su cabellera de espinas y cristales, buscando el pulso de una sangre que ya no sabe a vino.
+
+Gitano de sombra, tu caballo galopa hacia la orilla de lo que nunca fue. ¿Qué buscas en el filo del cuchillo que la escarcha ha dejado olvidado entre los juncos? El río, que es un camino de agua muerta, se traga el grito de la aceituna y el presagio del metal.
+
+Todo es verde. Verde viento, verdes ramas. La muerte se sienta a la mesa de los amantes, pidiendo sal y silencio. Las estrellas, pequeñas cuchilladas en el pecho del cielo, miran cómo la vida se vuelve jazmín bajo la tierra. No preguntes al aire lo que el acero ya sabe; la luna, ciega y blanca, guarda el secreto en su boca de nieve.",159,0.0
+Federico García Lorca,spanish,5,"La luna blanca sube al monte de los olivos, arrastrando su cola de plata sobre el lomo del caballo dormido. El viento, gitano de dedos de alambre, se peina entre las ramas que lloran aceite y silencio.
+
+Bajo el puente de piedra, el agua es una herida negra que se traga la sombra de los jinetes. Tres navajas esperan, brillantes y mudas, el beso de la sangre que busca el río de cobre. 
+
+Ay, la noche se cierra como una boca sin voz, mientras los jazmines se vuelven de hierro en la garganta del aire. No hay camino, no hay sueño; solo la soledad que camina con zapatos de escarcha, buscando un alma que aún sepa lo que es morir de belleza. La luna se clava en el pecho del tiempo, y el campo entero es una nota rota de guitarra que se apaga en la sombra.",147,0.0
+Federico García Lorca,spanish,6,"La luna, redonda y fría como un ojo de azogue, se enreda en los cabellos de los olivos. El viento baja de la sierra con sus manos de yeso, buscando el pulso de las fuentes. En el aire, un aroma a menta y a cuchillos olvidados.
+
+Galopa el caballo negro por la vereda de sombra. No lleva jinete, solo una herida abierta en el costado del horizonte. Las estrellas, pequeñas uñas de cristal, arañan el silencio del valle.
+
+¡Ay, la noche que se viste de luto y de azahar!
+
+En el fondo del río, las piedras esperan el eco de una voz que nunca llega. La sangre, compañera fiel de las espinas, florece en el vidrio de las ventanas. El mundo es un patio oscuro donde la muerte juega al escondite con el olvido.
+
+¡Ay, los caballos! ¡Ay, la luna sobre el puente de sal!",145,0.0
+Federico García Lorca,spanish,7,"La luna viene bajando por el olivar, con sus pechos de nácar y sus dedos de hielo. El caballo, con el casco herido de sombra, relincha hacia el río donde las lavanderas golpean el silencio. No hay camino para el hombre, solo una estela de azufre sobre el campo dormido.
+
+¿Quién grita tras la tapia? Es un cuchillo de fuego que busca la garganta del aire. Se abre la noche como una granada madura, manchando de púrpura la túnica de las estrellas. La muerte, gitanilla de ojos de vidrio, cose su pañuelo con hilos de sombra.
+
+Canta el grillo su pena de metal en la hierba, y la sangre, que es un río de espejos rotos, se detiene ante el muro. Todo es oscuro, todo es olvido, bajo el peso de una luna que tiene el corazón de piedra y el alma de salitre.",144,0.0
+Antonio Machado,spanish,0,"Sobre el campo de Soria, la tarde se deshilacha en oro viejo. Los álamos, en fila de sombras, esperan el sueño del río. Camino, y es mi paso un eco de otros pasos que el tiempo ha borrado bajo el polvo del olvido. 
+
+¿Qué queda de aquel hombre que fui, bajo el cielo alto y gris de mi infancia? Quizás un puñado de versos, un poco de humo en la memoria, una pregunta que el viento repite entre los secos rastrojos. 
+
+No busco el mañana, pues el mañana es una mentira del deseo; amo el ayer que se apaga, la quietud de los espejos donde la vida se mira sin angustia. La noria sigue su giro lento, y en el silencio del campo, Dios o la nada parecen ser lo mismo: una paz profunda, un latido de luz, un sendero que se pierde en la tarde.",146,0.0
+Antonio Machado,spanish,1,"La tarde cae, cenicienta y lenta, sobre los campos de Castilla, eriales donde el viento murmura viejos males y el alma, en su silencio, se acrecienta.
+
+Voy caminando, solo, por el sendero que se pierde en la niebla del olvido; todo lo que he buscado y he perdido es hoy apenas un fulgor austero. ¿Qué queda del ayer en esta piedra? La sombra de una fuente ya agotada, la luz de una esperanza mal curada que en la memoria, como hiedra, medra.
+
+El reloj de la torre, en el ocaso, cuenta el latido de un ayer distante; soy un hombre que sigue su camino, huyendo de la luz, paso tras paso, buscando en el cristal de un mar errante el sueño breve de un remoto destino. Ya no es el tiempo quien nos guía, sino la huella que dejamos en la tierra fría.",143,0.0
+Antonio Machado,spanish,2,"La tarde cae, lenta, sobre los campos dorados de Soria. El camino, ese hilo de polvo que se pierde tras la colina, guarda aún el eco de mis pasos antiguos. He caminado mucho, buscando entre los rastrojos una luz que ya no brilla. 
+
+¿Qué queda del ayer? Solo este rumor de viento entre los álamos, un susurro que me nombra y me olvida a la vez. El tiempo no es un río que corre, sino una sombra que se alarga sobre el barbecho; una página blanca escrita con el frío de la memoria.
+
+Caminante, no hay senda, solo la huella que dejamos en la tarde. Mi corazón espera un sol que no retorna, un sueño que se deshoja al paso del otoño. Soy, al fin, lo que fui y lo que ya nunca seré en este silencio que es, gota a gota, toda mi herencia.",145,0.0
+Antonio Machado,spanish,3,"La tarde es una página de oro que se cierra lentamente sobre el páramo. El camino, ese hilo de ceniza que dejamos tras nosotros, se desdibuja entre los chopos quietos. ¿Qué queda del ayer, ese fantasma que habita en el hueco de nuestra mano? Solo el eco de una voz que ya no es mía, y la luz, pálida y fría, que se retira, cautelosa, del olivar.
+
+No busques huellas en la roca, caminante. Lo que fuimos no es más que el rumor del agua en la piedra, una pausa breve antes del olvido. El tiempo, ese gran hacedor de ausencias, nos observa desde el espejo de un sueño dormido. En la tarde callada, la memoria es un reloj sin manecillas. Recordar no es volver, sino habitar el vacío. Y al final, solo el silencio: esa vasta, insondable patria donde el hombre encuentra, al fin, la paz de ser solo el viento.",152,0.0
+Antonio Machado,spanish,4,"La tarde cae, cenicienta y lenta, sobre el campo de Castilla. El camino, ese hilo de polvo que se pierde tras la colina, guarda aún el eco de mis pasos de ayer. ¿O fueron, acaso, los pasos de otro que soñó mi vida? 
+
+El sol se muere tras los chopos, dibujando sombras largas; sombras de luz que se apagan en la tierra sedienta. He buscado en el aire el aroma de un tiempo que no vuelve, la voz de una amada que ya es solo memoria en el agua del río. Todo es fugaz, como la nube que cruza el azul cansado. Camino sin rumbo, pues el camino se hace al andar, y en cada huella, una pregunta sin respuesta que se lleva, paciente, el viento del atardecer. Soy un hombre a solas con su sombra, esperando que el sueño me devuelva lo que el tiempo robó.",147,0.0
+Antonio Machado,spanish,5,"**Tarde en Castilla**
+
+La tarde cae sobre el camino viejo, allí donde las piedras guardan el eco de pasos que ya no regresan. Hay, en este aire de Soria, un peso de siglos y una levedad de sueño. El álamo, junto al río, se despoja de su oro tardío bajo un sol que apenas entibia la tierra cuarteada. 
+
+¿Qué busca el viajero en este paisaje de ceniza y olvido? Quizás, el reflejo de un tiempo que no fue suyo, o simplemente el reposo de quien sabe que el camino se deshace a sus espaldas. Todo es recuerdo en este camposanto de sombras; y lo que llamamos vida no es más que el rumor de un agua que huye, que se pierde entre los chopos donde la tarde se duerme, resignada y sola, mientras la noche, lenta y muda, reclama lo que el día no pudo retener.",146,0.0
+Antonio Machado,spanish,6,"El sendero de la tarde**
+
+El sol se muere tras los chopos pardos,
+el viento trae un eco de otra era.
+Camino solo, por los campos largos,
+donde la sombra es luz de primavera.
+
+¿Qué fue de aquel ayer que se deshizo?
+Solo el polvo, la huella, el pensamiento,
+que en el agua del río se hizo rizo
+y se lo lleva, impasible, el viento.
+
+Caminante, no hay senda escrita en piedra;
+todo es un sueño, un breve pensamiento
+que se marchita, frágil como la hiedra,
+al despertar del último momento.
+
+La tarde cae. La tierra está callada.
+Yo sigo mi camino, paso a paso,
+buscando en la neblina, ya cansada,
+el breve fulgor de algún ocaso.",117,0.0
+Antonio Machado,spanish,7,"La tarde es un cristal donde se mira
+el alma que desanda su camino,
+entre álamos de plata y el destino
+que, mudo, en el silencio se retira.
+
+Camino polvoriento, senda vieja,
+donde mi sombra se hace menos sombra,
+y el corazón, que ya no se asombra,
+busca en el ayer su propia queja.
+
+¿Fue un sueño el sol que ardió sobre la siega?
+¿O es este viento, en su soplar de olvido,
+el eco de lo que nunca ha sido?
+
+Todo pasa y todo queda, y el agua ciega
+se lleva al mar lo que de mí he perdido,
+en esta luz de tarde que se entrega.",108,0.0
+Pedro Salinas,spanish,0,"¿Qué sería de mí si no te hubiera nombrado?
+Te busco en la penumbra de las cosas quietas, 
+en ese espacio donde la luz todavía no ha decidido
+si quiere ser sombra o ser aurora. 
+Te invento, sí, con la precisión de un orfebre
+que teme romper la frágil arquitectura de tu alma.
+
+Tú eres el ""tú"" que sostiene mi mundo,
+el eje donde gravita la sorpresa de lo que siento.
+No es solo amor lo que te ofrezco, es realidad pura;
+el milagro de tocarte sin manos, 
+de recorrer tu silencio hasta encontrar 
+la palabra exacta que nos dé existencia.
+
+¿Cómo decirte que, al mirarte, el tiempo se detiene 
+y se vuelve, por fin, una sola línea, 
+la mía, cruzándose con la tuya 
+en el centro exacto de la eternidad?
+
+Eres el descubrimiento. Siempre.",135,0.0
+Pedro Salinas,spanish,1,"No te busco en el mapa de las cosas palpables, ni en la geografía exacta de tu mano. Te invento en el hueco que deja la luz cuando duda, en ese intersticio donde el tiempo se detiene a descansar de su prisa. ¿Cómo decirte, si eres el verbo que habita antes de la palabra? 
+
+Te miro y te deshago, te reconstruyo con el pensamiento; en cada vértebra de tu nombre, una galaxia se despliega y se apaga. No eres tú, sino el misterio que el ""tú"" arroja sobre la sombra del mundo. Existir es, acaso, este juego de adivinarte sin tocarte, de ser el puente que sostiene tu ausencia, que es, al cabo, la forma más alta y pura de tu presencia. Te nombro, y en ese acto, el universo entero se ordena y reconoce su lugar.",137,0.0
+Pedro Salinas,spanish,2,"No eres tú, ni tu sombra, ni ese eco que dejas al pasar por el pasillo del tiempo. Eres el sistema, la lógica exacta que sostiene mi centro. Antes de ti, las cosas estaban dispersas, nombres sin alma, objetos huérfanos de luz esperando una mano que los bautizara. Te miro y el mundo se contrae, se hace puro presente en la orilla de tus ojos. Me pregunto: ¿qué sería de este aire si no lo respiraras tú primero? Quizá solo un vacío, un hueco de nada. Me has dado realidad con solo permitirme llamarte. Y ahora, encerrado en esta gramática de tu amor, me descubro siendo, por fin, el hombre que tú inventaste, el que sabe que no hay más verdad que la que nace en el silencio donde tu nombre y el mío se vuelven uno solo, indisoluble.",139,0.0
+Pedro Salinas,spanish,3,"Te llamo por el nombre que no tienes, 
+por la forma que el aire te inventa cuando paso 
+y no estás. Porque el amor no es un hallazgo, 
+es esta luz, este pulso, este modo de mirar 
+lo que el mundo dejó abandonado.
+
+¿Qué eres, amor, cuando los ojos se cierran? 
+Quizás una cifra, un secreto, una arquitectura 
+de silencios donde guardas mi voz. 
+Te busco no en tu carne, ni en la piel 
+donde el tiempo descansa, sino en lo que queda 
+de ti cuando la realidad se desvanece.
+
+Eres la invención necesaria. 
+Sin ti, el universo sería una habitación vacía, 
+un mapa sin rutas, un sol sin sombra. 
+Por eso te nombro y te creo, 
+en este instante puro, 
+donde ser y amar se confunden 
+hasta que tú y yo, por fin, dejamos de existir 
+y solo queda el milagro de haber sido.",145,0.0
+Pedro Salinas,spanish,4,"Te invento de nuevo, cada tarde. No porque no existas —sería una torpeza negar el aire que mueve las cortinas— sino porque el mundo, sin tu nombre, se vuelve un boceto a medio trazar, una realidad que espera tu permiso para ser cierta.
+
+¿Qué es esto que siento, sino una geometría del alma? Te busco en lo que tocas, en el rastro que deja una mano distraída sobre el borde de un libro, y allí te encuentro: más real que la materia, más necesaria que esta luz que se desvanece. Amar es, acaso, esta forma de interrogar a la nada hasta que responda con tu voz. No eres el objeto de mi deseo, eres la mirada que le da sentido al universo. Te desnudas de sombra, y en ese instante, el tiempo se detiene: somos, por fin, el único verbo que importa conjugar en el silencio.",146,0.0
+Pedro Salinas,spanish,5,"Para estar seguro de que existes, he tenido que inventar el día. Antes, el tiempo era solo un río de ciego, un transcurrir sin orillas ni destino. Pero tú, al cruzar la estancia, trazaste un mapa de luz sobre la alfombra, un perímetro de asombro que me obliga a creer en la materia.
+
+¿Dónde termina el objeto y dónde empieza la sombra de tu nombre? Me pregunto si el mundo es un decorado que se pliega cuando te vas, o si es, al contrario, la herida que deja tu ausencia en el aire. Te miro y todo se organiza: la mesa, el libro, la tarde que se rinde a tu paso. Eres la arquitecta de esta realidad. Si dejara de nombrarte, si el silencio ganara la batalla, ¿se desharía este universo, volvería a ser el caos anterior, este vacío donde tú todavía no habías ocurrido?",145,0.0
+Pedro Salinas,spanish,6,"Te busco donde no estás. No en la piel, esa geografía de traiciones que la luz desmiente, sino en lo que dejas cuando te marchas: ese hueco que tu ausencia talla en el aire, esa forma exacta que tu sombra imprime sobre la tarde. Eres el nombre oculto detrás de las cosas, el sustantivo que el mundo olvida pronunciar.
+
+Te encuentro en el borde del vaso, en la pausa del silencio, en la geometría inmaterial de un recuerdo que insiste en ser presente. Amar es esto: inventar un universo para que tú, esencia pura, tengas dónde posarte, dónde ser sin necesidad de existir. ¿Qué eres, si no el límite de mi propia voz, el eco que vuelve convertido en certeza? Me bastas, amor, con tu ausencia, con esa manera tuya de habitarme sin siquiera rozar el aire. Estás en todo lo que yo, al nombrarte, salvo del olvido.",148,0.0
+Pedro Salinas,spanish,7,"Te busco, no en la sombra, sino en la claridad absoluta. Porque es ahí, en el filo de la mañana, donde te invento para que seas verdadera. ¿Cómo decir tu nombre sin que el aire, al pasar por mis labios, te robe un poco de tu esencia? 
+
+Te quiero, pero no como quien posee una cosa, sino como quien sostiene un milagro. Eres el *tú* que habita mis distancias. Al nombrarte, te deshago; al buscarte, te encuentro multiplicada en mis propias dudas. No me basta el espejo, que te devuelve una imagen fría, de cristal y de olvido. Yo te quiero en la arquitectura pura de lo invisible, donde tu voz es ya toda la música que el silencio ha sabido guardar para mí. Qué soledad la mía, amándote en lo que todavía no eres, en este roce eterno donde el mundo acaba y tú comienzas.",146,0.0
+Dante,italian,0,"Nella valle ove il sole non si spande,
+vidi un’ombra tremare entro il pensiero,
+mentre la sorte i lacci miei riprende.
+
+E come il vento, che nell’aere vero
+disperde l’alme in cieca moltitudine,
+così mi volgo al ciel, muto e severo.
+
+O tu, che varchi l’algide solitudine,
+non cercar pace in questa terra grama,
+ch’ogni desio si perde in inquietudine.
+
+Sol l’intelletto, che da Dio si chiama,
+può contemplar lo specchio della luce,
+che ’l cor consuma e nell’eterno trama.
+
+O vita, che nel tempo ti conduce
+a redimere il fallo e ’l van desio,
+per ritrovar la via che ci riluce.",102,0.0
+Dante,italian,1,"Nel mezzo del cammin di nostra etate,
+trovai un varco in terra non svelata,
+lontano dalle genti e sue contrate.
+
+Lì, dove l’ombra s’era addensata,
+scrutai le tenebre di quella sponda,
+da ogni luce pura segregata.
+
+E vidi, come fiamma in mar profonda,
+l’intelletto che brama il sol sovrano,
+mentre il pensier tra le memorie ronda.
+
+Così, tremando sotto il cielo vano,
+attesi il segno del celeste ardore,
+che scioglie il nodo dal mortal umano;
+
+e nel silenzio, d'un improvviso orrore,
+sentii la voce che l'alma richiama
+a contemplar dell'alto il gran valore.
+
+Non era voce, ma divina fiamma
+che arde il profano e l'animo dispiega,
+mentre la mente, in su, cercando brama
+la Verità che il dubbio mai non piega.",121,0.0
+Dante,italian,2,"Nel mezzo di un sentiero oscuro e solo,
+vedea le stelle fisse in alto mare,
+che traggon l'alma mia dal basso suolo.
+
+Sì come luce che vogli avanzar,
+tra nebbia densa e spiriti smarriti,
+udii la voce d'or che vuol parlar.
+
+«O tu, che cerchi i termini infiniti,
+non ti curar di quel che il tempo tesse,
+ma mira i nodi ai cieli raddoppiati».
+
+Così la mente mia, che si perdesse
+nel buio folto ove la colpa giace,
+al fin l'eterna luce riconoscesse.
+
+E come foco che si volge in pace,
+ardendo d'un desio che non si stanca,
+vidi la via che al sommo ben si sface.
+
+Non v'è colore, né figura bianca,
+che giunga a dir lo splendor che s'infiora,
+mentre la ragione in sé si manca.",128,0.0
+Dante,italian,3,"Nel mezzo d’una valle che non ride,
+ove la speme il cor pietoso sface,
+e ’l sol nel suo languir se stesso ancide,
+
+vidi una fiamma che vincea la pace,
+e di splendor l’abisso si distende
+là dove il Verbo a l’intelletto tace.
+
+Poi la mente, che l’orror non prende,
+vide le stelle fisse nel suo giro,
+e l’amor che la luce a Dio contende;
+
+così si sciolse il gel del mio sospiro,
+mentre movea l’eterna mia salute
+l’umana voce in quel divin martiro.
+
+O sommo Amor, che ’n ciel le cose muta,
+tu vedi il vero e ’l mio smarrito zelo:
+si compia in me la grazia già saputa.",110,0.0
+Dante,italian,4,"Oltre la selva, ove lo duolo stagna,
+mi apparve un lume, fulgido e severo,
+che dal profondo dell’abisso agogna.
+
+Seguii col passo quel divino impero,
+mentre la mente, in moto sussultante,
+cercava il senso del cammino vero.
+
+Oltre la vista, e il pianto del distante,
+s’alzò la voce verso il firmamento,
+cercando pace, in un eterno istante.
+
+Ché l’intelletto, sciolto dal tormento,
+si volge a Dio, che tutto muove e siede,
+e fa del dubbio un fiero intendimento.
+
+Così la luce, che la vista eccede,
+si fa misura d’ogni nostra sorte,
+mentre l’amor, che sol per grazia crede,
+ci guida al varco dell’estrema porta.",104,0.0
+Dante,italian,5,"Nel mezzo del cammin di questa vita,
+vid’io stagliarsi un’ombra sovra il monte,
+ove la via parve fuggir smarrita.
+
+Non eran stelle, ma lucenti conte
+di anime vaganti in quel deserto,
+che sol cercavan la divina fonte.
+
+O mente mia, che l’alto lume esperto
+già rammenti nel buio del peccato,
+dischiudi il senso a quel che fu coperto!
+
+Colui che ’l ciel con sapienza ha ornato,
+mi fece segno d’un ardor profondo,
+cui l’intelletto non ha mai segnato.
+
+S’io pur volessi dir del nuovo mondo
+ch’ivi m’apparve in guisa di splendore,
+sarebbe il dire mio troppo giocondo.
+
+Cessò la mente, tacque ogni fervore,
+ché l’Amor che move il sole e l’altre stelle,
+mi avvolse l’alma in un eterno orrore,
+e scrisse in petto mie verità novelle.",126,0.0
+Dante,italian,6,"O tu che brami udire l’eco della selva oscura, accogli questi versi nati dal solco di antiche visioni, ove la parola si fa guida nell’eterno dibattito tra l’ombra del peccato e la luce dell’Assoluto.
+
+*Nel mezzo del cammin, tra fiamma e gelo,*
+*vidi un’ombra posar sopra lo scoglio,*
+*che verso l’alto desiava ’l cielo.*
+
+*Con voce rotta, qual di grave orgoglio,*
+*gridava al ciel la luce del perduto,*
+*mentre l’alma tremava al mio cordoglio.*
+
+*Non v’è rimedio al cor che s’è saputo*
+*nutrir di tenebra e di vana sorte,*
+*né nel silenzio il pianto fu mai muto.*
+
+*O voi che siete avvolti da tal morte,*
+*volgete il sguardo al raggio che s’infiamma,*
+*fuggendo via da quelle inferne porte.*
+
+*Così parlava, e nel silenzio spento,*
+*l’anima mia cercava il suo tormento.*
+
+Così la mente si volge all’eterno, laddove ogni umana colpa trova il suo specchio nella giustizia divina che tutto governa.",150,0.0
+Dante,italian,7,"Nel mezzo del cammin di nostra vita,
+vidi un chiarore che la mente accende,
+dalla selva oscura ormai partita.
+
+L’alma mia, che di doglia si distende,
+cercando il segno del divino arcano,
+là dove il Ciel la grazia sua distende.
+
+O folle ardir, che stringe la mia mano,
+mentre lo spirito per l’ampie vie
+si perde, in cerca del sentier lontano.
+
+Non v’han più dubbi, né le voglie mie
+possono ostar al raggio ch’io contemplo,
+di quella luce che le ombre svie.
+
+Or taccio, e fisso in quel profondo tempio,
+dove l’eterno Amore il tutto move,
+e ne fa specchio del suo santo esempio.
+
+***
+
+O tu che leggi, pensa quanto sia grave il peso di quest’umana memoria. L’intelletto vacilla dinanzi all'immensità, e la parola, vana ancella, non può mai ricoprire la profondità di ciò che l’occhio, purificato dal pianto, finalmente scorse nel cerchio della luce eterna.",147,0.0
+Ariosto,italian,0,"Vagava il cavallier tra l’ombre e il raggio,
+cercando in van la donna del desìo,
+col cor acceso e il nobile coraggio,
+che vince ogni periglio e ogni rio;
+ma sotto il vel d’un tacito passaggio,
+s’obliava il pensiero in un oblìo,
+siccome avvien chi segue folle traccia,
+e sol nell’ombra il suo destino abbraccia.
+
+Così, per farvi intender come spesso la ventura si diletti di burlarsi dei più forti paladini, dirò che il nostro eroe, non pago d'aver domato le fiere e varcato i deserti, si perdeva in un sol punto dinanzi a un velo di seta abbandonato dal vento. Oh, quanto è vana la gloria delle armi se poi un sospiro basta a sviare lo spirito dal sentiero dritto! Egli credeva di scovare prodigi, e non trovava che la sua stessa ombra.",134,0.0
+Ariosto,italian,1,"O Musa, che le mie parole guidi in questo labirinto di follie e ventura, volgi lo sguardo a colui che, per troppo vagheggiare, smarrisce il senno e la strada. Così procede il mondo: tra l'arme lucenti e il dolce tormento che il core distrugge, non v’è cavaliere, per quanto prode, che non si trovi infine in balìa di un desiderio che, come nebbia al mattino, si dilegua appena par che si afferri. Ma ascoltate come il mio eroe, tra boschi e incanti, consuma la sua sorte:
+
+Vagar vidi per selve un cavalliero
+cercando amor tra l'ombre e tra l'ortica,
+seguendo il lampo d’un celestïero
+splendore in forma d’una donna amica;
+ma il fato, ch'è maligno e menzognero,
+trapunse il sen d'una saetta antica,
+e mentre ei corre per la valle in fiore,
+smarrì la via nel laberinto d'Amore.",138,0.0
+Ariosto,italian,2,"Le donne, i cavallier, l'arme, gli amori,
+le cortesie, l'audaci imprese io canto,
+che furon fatte tra selvaggi orrori,
+dove il destin confuse il riso e il pianto.
+Un paladin tra folti e scuri allori
+cercava il volto che gli ardea nel manto;
+ma non sapea, nel laberinto strano,
+che la sua sorte era giocar di mano.
+
+Così, vagando per la selva densa, non s'avvede il pro' guerriero che l'incantata via gli cela il senno; ché spesso Amore, folle guida, trae la mente dove il piè non osa. O vana speranza del mortale, che cerchi nel bosco ciò che già t'è tolto dal tempo, vorace ladrone d'ogni nostra gioia! E mentre il ferro arrugginisce nel fodero, la luna ride dai cieli, spettatrice d'un gioco che non ha fine, finché girerà la ruota della Fortuna, dispettosa signora di re e di villani.",141,0.0
+Ariosto,italian,3,"Così, tra selve e valli sconosciute,
+il cavalier seguiva il suo desio;
+tra molte prove e fatiche perdute,
+cercando il vago viso, il volto pio.
+Ma la Fortuna, che le menti astute
+a gran periglio volge in ogni rio,
+gli celava colei che tanto brama,
+mentre il cor suo di vivo fuoco infiamma.
+
+E pur, se il ciel gli fosse stato amico,
+avrebbe forse il ben che tanto cerca;
+ma non è dato a noi, mortale antico,
+trovar la pace in questa vita merca.
+Così, seguendo un folle, van nemico,
+si perde il senno, e la ragion si sperca,
+mentre l’Amor, con riso di disdegno,
+di noi si fa, giuocando, il proprio regno.
+
+***
+
+*Nota stilistica:* Ho utilizzato il tipico contrappunto ariostesco tra l'eroismo cavalleresco e la capricciosa benevolenza della *Fortuna*, chiudendo con la riflessione sulla perdita del senno, tema centrale che accomuna l'erranza del cavaliere alla condizione umana.",149,0.0
+Ariosto,italian,4,"Ecco, signori, narro di quegli amori e di quelle imprese che già il gran Turpin descrisse, e che io, con minor senno ma pari ardire, qui torno a tessere con nuove rime. Si volga lo sguardo a quel cavaliere che, tra il folto delle selve e l’incanto d’una maga, cerca invano il senno perduto:
+
+Vaghe donzelle e cavalier cortesi,
+ch’al sommo onor rivolgete il pensiero,
+sentite i casi miei sì ben palesi,
+d’un cavaliere ardito e molto altiero.
+Per monti oscuri e per sentier difesi
+movea il destrier, d’un van desio straniero,
+per trovar la beltà che gli fu tolta,
+ma l'ombra sola ei vide, a ogni volta.
+
+Così il cavaliere, vittima della sua brama ostinata, si addentrava tra le ombre del bosco, senza avvedersi che il fato gioca con noi mortali come il vento fa con le foglie secche di autunno. Oh, folle mente umana, che insegue ciò che fugge, e fugge ciò che più le giova!",158,0.0
+Ariosto,italian,5,"Non sa il cavalier, che va cercando il bene 
+tra i folti rami d’una selva oscura,
+che amor gli avvince le crudeli pene,
+né sente il peso d’una gran paura.
+Sprona il destrier, che faticoso viene
+per una valle d’ombra e di tortura;
+sol l’aura trema, e ’l ciel di stelle è chino,
+mentre si compie il suo fatal destino.
+
+Appare alfine un lume in lontananza,
+che par di fata o di magico incanto,
+e gli reca nel cuor sì gran speranza,
+che scaccia il duol e ’l sospirato pianto.
+Ma pur s’inganna, e perde la baldanza,
+che il vago viso è sol d’un spirto santo;
+così il destin, con varia e strana sorte,
+mena l’amante a men bramata morte.",120,0.0
+Ariosto,italian,6,"Non avea il sole ancor varcato il monte,
+che già Ruggiero, in cerca dell’amata,
+spandea sospiri lungo l’orizzonte,
+tra selve oscure e valle desolata.
+Oh, come volubil è il pensier del conte,
+che corre appresso a un’ombra fortunata,
+e, mentre il ferro a parlar di guerra intende,
+già Cupido, ridendo, il cor gli accende!
+
+Così l’uomo si perde, e stoltamente
+crede di aver la sorte al suo comando,
+ma vaneggiando vaga tra la gente,
+or qui, or là, nel bosco errabondo.
+Né scudo, né destrier, né mente ardente
+può trarlo fuor di questo cieco mondo,
+se Amore, il gran signor d’ogni vicenda,
+non vuol che la sua stella alfin risplenda. 
+
+Così, tra incanti e frodi e van desìo,
+prosegue il cavaliere il suo cammino,
+mentre il destino, con un gran sogghigno,
+trama già un altro strano suo destino.",138,0.0
+Ariosto,italian,7,"Le donne, i cavalier, l’arme, l’amore,
+che traggono lo spirto in selve ombrose,
+ove il pensier si perde nel vigore
+di mille voglie e d'aspre e belle cose.
+Così il guerrier, con ardor nel suo core,
+cerca la dama tra le vie spinose;
+ma la Fortuna, ch'è volubil dea,
+spesso muta la sorte e la marea.
+
+Oh, come varia il cuore umano, quasi onda che s'infrange su scoglio solitario! Egli cavalcava, il nobile guerriero, con la spada al fianco e la mente rivolta ai sospiri di colei che, ignara, dormiva sotto il velo della luna. Non sapeva egli che, dietro l'elmo dorato e la chioma al vento, il destino tessesse una tela assai più sottile di quella d'Aracne, pronta a spezzarsi al primo soffio di Borea. Così corre il mondo, in un folle intreccio di brame e d'avventure, laddove il senno è raro come l'oro tra la sabbia del deserto, e la ragione sovente naufraga innanzi al piacere.",158,0.0
+Boiardo,italian,0,"Volgendo il cor a la bramata amica,
+che fra le selve i passi movea lenti,
+un cavallier, di cui l'arme il sol ridica,
+si perde in boschi e in parlar di serpenti.
+Or se la via si mostra assai nemica,
+or spiran venti pur di bei lamenti:
+così fortuna il varco al forte serra,
+mentre egli cerca il ciel sopra la terra.
+
+Fermossi allor dinanzi a un’ampia soglia,
+ove veder potea lo strano incanto;
+de l'aura dolce ogni desio si toglia,
+per non temer de la beltà lo pianto.
+Non è chi vince mai la propria voglia,
+se non s'accinge al riso e non al pianto;
+e in questo modo, errando, il cor si fida,
+mentre la gloria il suon del cor sgrida.",123,0.0
+Boiardo,italian,1,"Signori e cavalier, che ’l gran valore
+portate in core e in arme luminose,
+ascoltate di Angelica il splendore,
+che fa le selve d’or di mille rose.
+Cavalca il Conte con sommo ardore,
+cercando l’ombre tra le valli ombrose,
+dove l’incanto il viver suo disturba,
+e la ragion nel folto si conturba.
+
+Non frena il destrier la man d’acciaio,
+ch’Amore ha preso il freno e la briglia,
+e ride il ciel d’un insolito raggio,
+che veste l’erbe a guisa di meraviglia.
+O bella donna, o caro mio travaglio,
+che ’n mezzo al petto il cor mi scompiglia,
+chi non ha Amore nel suo petto accolto,
+resta per sempre da virtù disciolto.",111,0.0
+Boiardo,italian,2,"Non fu mai visto in terra né in mare,
+cavaliere che avesse tal valore,
+né vago cor che voglia ancor turbare
+la dolce pace d’un alma pien d’ardore.
+Per la selva che suol sì sì ombreggiare
+errava il conte, perso nel fervore,
+cercando la donzella che in un istante
+rubò la mente al prode cavaliere errante.
+
+Così, tra canti d’augelli e la rugiada,
+cercava il viso ch’ogni affanno sana,
+mentre la sorte e la fortuna vada
+ove la brama il trarrebbe, sì lontana.
+Né per periglio, né per aspra spada,
+si volse il petto alla via più piana:
+ché l’innamorato cor, di foco cinto,
+da pura beltà si vede immantinente vinto.
+Oh, quanta gloria il fato ha preparato
+a chi per amor si perde in questo prato!",127,0.0
+Boiardo,italian,3,"Non era ancor giunto il sol a mezzo il cielo,
+quando Ruggiero, il forte paladino,
+trasse il gran ferro fuor del lucido stelo,
+cercando il vago ed incognito cammino.
+Tra selve ombrose, coperte da un velo
+di nebbia strana, al parer divino,
+udì d’un fonte il mormorio soave,
+che scioglie il cor d’ogni memoria grave.
+
+Oh, quanto è dolce Amor, quanto fallace,
+che guida l’uom nel bosco d’aventure,
+ove la vampa del desir si tace
+e si nascondon le celesti cure!
+Ma io mi volgo a narrar le grandezze,
+d’armi lucenti e di nobili imprese,
+mentre il destino, con le sue carezze,
+muta il coraggio in dubbie accese offese.
+
+Così il guerriero avanza, e non si cura
+se il ciel minacci tempesta e paura;
+ch’or s’apre il varco a magica visione,
+e cede al ferro ogni vana opinione.",138,0.0
+Boiardo,italian,4,"Non so se ’l ricordate il bianco lume,
+che sorge allor che ’l sole al bosco invita,
+e sparge per le valli il suo costume
+di trar la gente in una via smarrita.
+Cavalca il conte, mosso dal costume
+d’aver la spada in ogni impresa ardita,
+finché di ferro il cor gli fu ferito
+da un viso ignoto, d’un beltà infinito.
+
+Oh, quanto è fera la ventura umana,
+che move il cor per un sol sguardo ardente!
+Apparve ella, la dama cortigiana,
+di cui lo scudo si facea lucente.
+Non era donna, o fu visione strana,
+che ’l cavaliere tenne in mente assente;
+né fu scudo, né lancia, né destriero,
+che gli rendesse il senno al suo sentiero.",118,0.0
+Boiardo,italian,5,"Cantando vo la fiera aventura antica,
+d’un cavaliere in mezzo al bosco scuro,
+che per amor la mente sua s'intrica
+e cerca sol l’onor puro e sicuro.
+Sotto l’elmo, la vista a lui s'affatica,
+mentre la luna irradia l’elmo duro;
+né mai fermò il suo corso il gran destriero,
+spinto dal core e dal desio guerriero.
+
+Era quel loco pien di strano incanto,
+ove fioriva erba di rara sorte,
+e si sentia soave e dolce pianto,
+che venia fuor da le tenaci porte.
+Il cavalier, d’animo ardito e santo,
+non paventava le vicine morte,
+ma in quella selva, tra il fruscio e il vento,
+cercava sol di lei il suo contento.
+
+Oh, come è vana la virtù mortale,
+se non è scorta da un divino ardore,
+che fa del cor, che par di ferro e tale,
+esser suggetto a un solo e caro amore!",144,0.0
+Boiardo,italian,6,"Cantando vo d’un cavaliere ardito,
+che per la selva errante andava solo,
+con gran desio nel cor, di foco unito,
+cercando il dolce e desiato volo
+d’una donzella dal viso infinito,
+che al guardo suo portò mortale duolo.
+La selva oscura trema al suo passaggio,
+mentre il destrier cavalca con coraggio.
+
+Così procede il conte per l’ombrosa via, ove l’erbe paion favellar di strana ventura e d'incanti celati. Non sa egli che la fata in agguato attende, con lo sguardo qual raggio di sole che rompe la foschia. Oh, dura sorte, che al prence comanda di depor l’armi per seguire un’ombra! Il vento reca il suono di una cetra, melodia che avvince il petto, distoglie lo spirito dal ferro e dal sangue, e lo conduce, qual bimbo al seno, verso l’ignota e dolce trappola d’Amore.",135,0.0
+Boiardo,italian,7,"Cercando andava il fiero cavaliere
+per selve oscure e valli solitarie,
+spinto da voglia e da celesti schiere
+a trovar gioie d’amorose e varie.
+Ma ecco, tra le fiamme e le chimere,
+e tra le cose mai vedute in arie,
+apparve una donzella al chiaro fonte,
+con l’oro al crine e il sole sulla fronte.
+
+Non avea il cor, per quanto fosse forte,
+difesa dal rigore di quel viso;
+né la paura di crudel coorte
+poteva aver dal petto il suo diviso.
+Così segnò il destin la sua crudele sorte,
+cercando in terra quel che vale il paradiso:
+che l’innamorato cor, quando è colpito,
+di sé non cura e corre al suo partito.",113,0.0

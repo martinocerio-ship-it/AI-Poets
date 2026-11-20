@@ -1,0 +1,8 @@
+# QLoRA fine-tuning and generation (CUDA GPU and compatible CUDA/Torch needed)
+-r requirements.txt
+torch>=2.4,<3
+transformers>=4.51.3,<5
+accelerate>=1.5,<2
+peft>=0.15,<1
+bitsandbytes>=0.45,<1
+# unsloth is optional for 01_dry_run.py and 03_generate.py
